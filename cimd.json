@@ -1,0 +1,7 @@
+{
+  "client_id": "https://nicolas-oliveira.github.io/mrs-minutes-belvo-bridge/cimd.json",
+  "client_name": "Mrs. Minutes Belvo Bridge",
+  "grant_types": ["urn:ietf:params:oauth:grant-type:device_code", "refresh_token"],
+  "scope": "openid profile email offline_access",
+  "token_endpoint_auth_method": "none"
+}
